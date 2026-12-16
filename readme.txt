@@ -1,11 +1,11 @@
-=== TecnikGeek Autoload Optimizer ===
+=== Autoload Optimizer by TecnikGeek ===
 Contributors: tecnikgeek
 Donate link: https://pietrodefilippis.it/donazione/
 Tags: autoload, database, performance, optimization, transients
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.3.0
+Stable tag: 1.3.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -15,7 +15,7 @@ Find the autoloaded options that slow down every page, remove expired transients
 
 WordPress reads all the options marked "autoload" on every single page, even when they are not needed. On a site that has been running for years, or that changed hosting, they easily grow to several megabytes, mostly left behind by plugins that are no longer installed. Every visit pays for them.
 
-TecnikGeek Autoload Optimizer shows you exactly what is loaded, how much it weighs and what you can safely do about it.
+Autoload Optimizer shows you exactly what is loaded, how much it weighs and what you can safely do about it.
 
 **What it does**
 
@@ -79,6 +79,9 @@ It works on the options table of the site where it is used. On a network, use it
 
 == Changelog ==
 
+= 1.3.1 =
+* On WordPress.org the plugin is now called "Autoload Optimizer by TecnikGeek". No changes to the features.
+
 = 1.3.0 =
 * Longer prefix for every name, protected options checked without case, fallback for the autoload functions.
 
@@ -96,6 +99,9 @@ It works on the options table of the site where it is used. On a network, use it
 * Last version distributed outside WordPress.org.
 
 == Upgrade Notice ==
+
+= 1.3.1 =
+New plugin name, no changes to the features.
 
 = 1.3.0 =
 Longer prefix for every name, protected options checked without case, fallback for the autoload functions.

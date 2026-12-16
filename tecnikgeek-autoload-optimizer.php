@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name:       TecnikGeek Autoload Optimizer
+ * Plugin Name:       Autoload Optimizer by TecnikGeek
  * Plugin URI:        https://pietrodefilippis.it/plugin/tk-autoload-optimizer/
  * Description:       Finds the autoloaded options that slow down every page of your site, removes expired transients and turns autoload off where it is not needed, with a list to turn it back on.
- * Version:           1.3.0
+ * Version:           1.3.1
  * Requires at least: 6.4
  * Requires PHP:      7.4
  * Author:            TecnikGeek
@@ -22,7 +22,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'TKAOPT_VER' ) ) {
-	define( 'TKAOPT_VER', '1.3.0' );
+	define( 'TKAOPT_VER', '1.3.1' );
 }
 define( 'TKAOPT_FILE', __FILE__ );
 define( 'TKAOPT_DIR', plugin_dir_path( __FILE__ ) );
